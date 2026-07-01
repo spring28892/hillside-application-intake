@@ -1,0 +1,11 @@
+[project]
+name = "hillside-application-intake"
+version = "0.1.0"
+description = "Provider-neutral multi-model fallback reference implementation for structured extraction from paper application forms"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]

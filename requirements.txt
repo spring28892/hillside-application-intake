@@ -1,0 +1,11 @@
+# Reference adapters — install any subset that matches your provider chain.
+anthropic>=0.40.0
+openai>=1.50.0
+google-genai>=1.0.0
+
+# Utilities
+pymupdf>=1.24.0
+
+# Test
+pytest>=8.0.0
+pytest-asyncio>=1.0.0
